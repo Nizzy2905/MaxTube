@@ -116,7 +116,7 @@ on:
 jobs:
   build-tweaks:
     name: Build Tweaks
-    runs-on: macos-15-intel
+    runs-on: macos-26-intel
 
     steps:
       - name: Check for conflicting inputs
